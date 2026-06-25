@@ -1,0 +1,247 @@
+[
+  {
+    "_id": {
+      "$oid": "665000000000000000000701"
+    },
+    "billCode": "BILL-SUN101-2026-06",
+    "houseId": {
+      "$oid": "665000000000000000000201"
+    },
+    "roomId": {
+      "$oid": "665000000000000000000301"
+    },
+    "billingPeriod": "2026-06",
+    "items": [
+      {
+        "type": "ROOM_RENT",
+        "name": "Room rent",
+        "quantity": 1,
+        "unit": "month",
+        "unitPrice": 3000000,
+        "amount": 3000000
+      },
+      {
+        "type": "SERVICE",
+        "serviceFeeId": {
+          "$oid": "665000000000000000000601"
+        },
+        "name": "Electricity",
+        "quantity": 125,
+        "unit": "kWh",
+        "unitPrice": 3500,
+        "amount": 437500,
+        "meter": {
+          "previous": 1480,
+          "current": 1605
+        }
+      },
+      {
+        "type": "SERVICE",
+        "serviceFeeId": {
+          "$oid": "665000000000000000000602"
+        },
+        "name": "Water",
+        "quantity": 2,
+        "unit": "person",
+        "unitPrice": 20000,
+        "amount": 40000
+      },
+      {
+        "type": "SERVICE",
+        "serviceFeeId": {
+          "$oid": "665000000000000000000603"
+        },
+        "name": "Internet",
+        "quantity": 1,
+        "unit": "room",
+        "unitPrice": 100000,
+        "amount": 100000
+      },
+      {
+        "type": "SERVICE",
+        "serviceFeeId": {
+          "$oid": "665000000000000000000604"
+        },
+        "name": "Parking",
+        "quantity": 1,
+        "unit": "vehicle",
+        "unitPrice": 100000,
+        "amount": 100000
+      }
+    ],
+    "subtotal": 3677500,
+    "discount": 0,
+    "totalAmount": 3677500,
+    "paidAmount": 3677500,
+    "dueDate": {
+      "$date": "2026-06-10T23:59:59.000Z"
+    },
+    "status": "PAID",
+    "note": null,
+    "createdBy": {
+      "$oid": "665000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-06-01T02:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-05T09:30:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000702"
+    },
+    "billCode": "BILL-SUN102-2026-06",
+    "houseId": {
+      "$oid": "665000000000000000000201"
+    },
+    "roomId": {
+      "$oid": "665000000000000000000302"
+    },
+    "billingPeriod": "2026-06",
+    "items": [
+      {
+        "type": "ROOM_RENT",
+        "name": "Room rent",
+        "quantity": 1,
+        "unit": "month",
+        "unitPrice": 2500000,
+        "amount": 2500000
+      },
+      {
+        "type": "SERVICE",
+        "serviceFeeId": {
+          "$oid": "665000000000000000000601"
+        },
+        "name": "Electricity",
+        "quantity": 80,
+        "unit": "kWh",
+        "unitPrice": 3500,
+        "amount": 280000,
+        "meter": {
+          "previous": 920,
+          "current": 1000
+        }
+      },
+      {
+        "type": "SERVICE",
+        "serviceFeeId": {
+          "$oid": "665000000000000000000602"
+        },
+        "name": "Water",
+        "quantity": 1,
+        "unit": "person",
+        "unitPrice": 20000,
+        "amount": 20000
+      },
+      {
+        "type": "SERVICE",
+        "serviceFeeId": {
+          "$oid": "665000000000000000000603"
+        },
+        "name": "Internet",
+        "quantity": 1,
+        "unit": "room",
+        "unitPrice": 100000,
+        "amount": 100000
+      }
+    ],
+    "subtotal": 2900000,
+    "discount": 0,
+    "totalAmount": 2900000,
+    "paidAmount": 0,
+    "dueDate": {
+      "$date": "2026-06-10T23:59:59.000Z"
+    },
+    "status": "OVERDUE",
+    "note": "Payment reminder sent.",
+    "createdBy": {
+      "$oid": "665000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-06-01T02:10:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-11T00:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000703"
+    },
+    "billCode": "BILL-GREENA201-2026-06",
+    "houseId": {
+      "$oid": "665000000000000000000202"
+    },
+    "roomId": {
+      "$oid": "665000000000000000000303"
+    },
+    "billingPeriod": "2026-06",
+    "items": [
+      {
+        "type": "ROOM_RENT",
+        "name": "Room rent",
+        "quantity": 1,
+        "unit": "month",
+        "unitPrice": 3800000,
+        "amount": 3800000
+      },
+      {
+        "type": "SERVICE",
+        "serviceFeeId": {
+          "$oid": "665000000000000000000605"
+        },
+        "name": "Electricity",
+        "quantity": 110,
+        "unit": "kWh",
+        "unitPrice": 3500,
+        "amount": 385000,
+        "meter": {
+          "previous": 2050,
+          "current": 2160
+        }
+      },
+      {
+        "type": "SERVICE",
+        "serviceFeeId": {
+          "$oid": "665000000000000000000606"
+        },
+        "name": "Water",
+        "quantity": 2,
+        "unit": "person",
+        "unitPrice": 25000,
+        "amount": 50000
+      },
+      {
+        "type": "SERVICE",
+        "serviceFeeId": {
+          "$oid": "665000000000000000000607"
+        },
+        "name": "Internet",
+        "quantity": 1,
+        "unit": "room",
+        "unitPrice": 120000,
+        "amount": 120000
+      }
+    ],
+    "subtotal": 4355000,
+    "discount": 0,
+    "totalAmount": 4355000,
+    "paidAmount": 2000000,
+    "dueDate": {
+      "$date": "2026-06-10T23:59:59.000Z"
+    },
+    "status": "PARTIALLY_PAID",
+    "note": "Remaining amount: 2,355,000 VND.",
+    "createdBy": {
+      "$oid": "665000000000000000000003"
+    },
+    "createdAt": {
+      "$date": "2026-06-01T03:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-07T08:10:00.000Z"
+    }
+  }
+]

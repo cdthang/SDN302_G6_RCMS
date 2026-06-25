@@ -1,0 +1,113 @@
+[
+  {
+    "_id": {
+      "$oid": "665000000000000000000301"
+    },
+    "houseId": {
+      "$oid": "665000000000000000000201"
+    },
+    "roomNumber": "101",
+    "floor": 1,
+    "capacity": 2,
+    "areaM2": 28,
+    "monthlyRent": 3000000,
+    "deposit": 3000000,
+    "description": "Window room with private bathroom and balcony.",
+    "images": [
+      "/uploads/rooms/sun-101-1.jpg",
+      "/uploads/rooms/sun-101-2.jpg"
+    ],
+    "status": "OCCUPIED",
+    "createdBy": {
+      "$oid": "665000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-01-10T00:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-01T00:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000302"
+    },
+    "houseId": {
+      "$oid": "665000000000000000000201"
+    },
+    "roomNumber": "102",
+    "floor": 1,
+    "capacity": 2,
+    "areaM2": 24,
+    "monthlyRent": 2500000,
+    "deposit": 2500000,
+    "description": "Compact room with private bathroom.",
+    "images": [
+      "/uploads/rooms/sun-102-1.jpg"
+    ],
+    "status": "OCCUPIED",
+    "createdBy": {
+      "$oid": "665000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-01-10T00:05:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-01T00:05:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000303"
+    },
+    "houseId": {
+      "$oid": "665000000000000000000202"
+    },
+    "roomNumber": "A201",
+    "floor": 2,
+    "capacity": 3,
+    "areaM2": 32,
+    "monthlyRent": 3800000,
+    "deposit": 3800000,
+    "description": "Large room with kitchen corner and air conditioner.",
+    "images": [
+      "/uploads/rooms/green-a201-1.jpg"
+    ],
+    "status": "OCCUPIED",
+    "createdBy": {
+      "$oid": "665000000000000000000003"
+    },
+    "createdAt": {
+      "$date": "2026-01-11T00:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-02T00:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000304"
+    },
+    "houseId": {
+      "$oid": "665000000000000000000202"
+    },
+    "roomNumber": "A202",
+    "floor": 2,
+    "capacity": 2,
+    "areaM2": 27,
+    "monthlyRent": 3200000,
+    "deposit": 3200000,
+    "description": "Available furnished room.",
+    "images": [],
+    "status": "AVAILABLE",
+    "createdBy": {
+      "$oid": "665000000000000000000003"
+    },
+    "createdAt": {
+      "$date": "2026-01-11T00:05:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-02T00:05:00.000Z"
+    }
+  }
+]

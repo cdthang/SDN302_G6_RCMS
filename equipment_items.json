@@ -1,0 +1,132 @@
+[
+  {
+    "_id": {
+      "$oid": "665000000000000000000501"
+    },
+    "roomId": {
+      "$oid": "665000000000000000000301"
+    },
+    "name": "Air conditioner",
+    "code": "AC-SUN101-01",
+    "quantity": 1,
+    "condition": "GOOD",
+    "purchaseDate": {
+      "$date": "2025-12-15T00:00:00.000Z"
+    },
+    "note": "Clean filter every three months.",
+    "status": "ACTIVE",
+    "createdBy": {
+      "$oid": "665000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-01-12T00:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-10T00:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000502"
+    },
+    "roomId": {
+      "$oid": "665000000000000000000301"
+    },
+    "name": "Wardrobe",
+    "code": "WD-SUN101-01",
+    "quantity": 2,
+    "condition": "GOOD",
+    "purchaseDate": {
+      "$date": "2025-12-15T00:00:00.000Z"
+    },
+    "note": null,
+    "status": "ACTIVE",
+    "createdBy": {
+      "$oid": "665000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-01-12T00:05:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-01-12T00:05:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000503"
+    },
+    "roomId": {
+      "$oid": "665000000000000000000302"
+    },
+    "name": "Bed",
+    "code": "BED-SUN102-01",
+    "quantity": 1,
+    "condition": "GOOD",
+    "purchaseDate": {
+      "$date": "2025-12-20T00:00:00.000Z"
+    },
+    "note": null,
+    "status": "ACTIVE",
+    "createdBy": {
+      "$oid": "665000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-01-12T00:10:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-01-12T00:10:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000504"
+    },
+    "roomId": {
+      "$oid": "665000000000000000000303"
+    },
+    "name": "Air conditioner",
+    "code": "AC-GREENA201-01",
+    "quantity": 1,
+    "condition": "NEEDS_MAINTENANCE",
+    "purchaseDate": {
+      "$date": "2025-11-10T00:00:00.000Z"
+    },
+    "note": "Cooling performance is weak.",
+    "status": "ACTIVE",
+    "createdBy": {
+      "$oid": "665000000000000000000003"
+    },
+    "createdAt": {
+      "$date": "2026-01-13T00:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-22T00:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000505"
+    },
+    "roomId": {
+      "$oid": "665000000000000000000303"
+    },
+    "name": "Washing machine",
+    "code": "WM-GREENA201-01",
+    "quantity": 1,
+    "condition": "GOOD",
+    "purchaseDate": {
+      "$date": "2025-11-10T00:00:00.000Z"
+    },
+    "note": null,
+    "status": "ACTIVE",
+    "createdBy": {
+      "$oid": "665000000000000000000003"
+    },
+    "createdAt": {
+      "$date": "2026-01-13T00:05:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-01-13T00:05:00.000Z"
+    }
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "_id": {
+      "$oid": "665000000000000000000b01"
+    },
+    "reportCode": "RPT-SUN101-0001",
+    "houseId": {
+      "$oid": "665000000000000000000201"
+    },
+    "roomId": {
+      "$oid": "665000000000000000000301"
+    },
+    "createdBy": {
+      "$oid": "665000000000000000000101"
+    },
+    "category": "PLUMBING",
+    "title": "Water leak under the sink",
+    "description": "Water leaks slowly from the pipe joint under the kitchen sink.",
+    "attachments": [
+      "/uploads/reports/rpt-sun101-leak.jpg"
+    ],
+    "priority": "HIGH",
+    "status": "RESOLVED",
+    "assignedTo": {
+      "$oid": "665000000000000000000002"
+    },
+    "resolution": "The pipe seal was replaced and the area was checked for further leakage.",
+    "resolvedAt": {
+      "$date": "2026-06-19T08:30:00.000Z"
+    },
+    "createdAt": {
+      "$date": "2026-06-18T12:20:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-19T08:30:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000b02"
+    },
+    "reportCode": "RPT-GREENA201-0002",
+    "houseId": {
+      "$oid": "665000000000000000000202"
+    },
+    "roomId": {
+      "$oid": "665000000000000000000303"
+    },
+    "createdBy": {
+      "$oid": "665000000000000000000104"
+    },
+    "category": "EQUIPMENT",
+    "title": "Air conditioner is not cooling",
+    "description": "The air conditioner runs but the room does not become cool.",
+    "attachments": [],
+    "priority": "MEDIUM",
+    "status": "IN_PROGRESS",
+    "assignedTo": {
+      "$oid": "665000000000000000000003"
+    },
+    "resolution": null,
+    "resolvedAt": null,
+    "createdAt": {
+      "$date": "2026-06-22T07:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-22T09:30:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000b03"
+    },
+    "reportCode": "RPT-SUN102-0003",
+    "houseId": {
+      "$oid": "665000000000000000000201"
+    },
+    "roomId": {
+      "$oid": "665000000000000000000302"
+    },
+    "createdBy": {
+      "$oid": "665000000000000000000103"
+    },
+    "category": "BILLING",
+    "title": "Request to verify electricity usage",
+    "description": "The electricity usage on the June bill seems higher than expected. Please verify the meter reading.",
+    "attachments": [
+      "/uploads/reports/rpt-sun102-meter.jpg"
+    ],
+    "priority": "LOW",
+    "status": "OPEN",
+    "assignedTo": {
+      "$oid": "665000000000000000000002"
+    },
+    "resolution": null,
+    "resolvedAt": null,
+    "createdAt": {
+      "$date": "2026-06-24T02:10:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-24T02:10:00.000Z"
+    }
+  }
+]

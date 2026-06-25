@@ -1,0 +1,110 @@
+[
+  {
+    "_id": {
+      "$oid": "665000000000000000000401"
+    },
+    "roomId": {
+      "$oid": "665000000000000000000301"
+    },
+    "renterId": {
+      "$oid": "665000000000000000000101"
+    },
+    "isRepresentative": true,
+    "moveInDate": {
+      "$date": "2026-02-01T00:00:00.000Z"
+    },
+    "moveOutDate": null,
+    "vehicleCount": 1,
+    "status": "ACTIVE",
+    "createdBy": {
+      "$oid": "665000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-02-01T00:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-02-01T00:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000402"
+    },
+    "roomId": {
+      "$oid": "665000000000000000000301"
+    },
+    "renterId": {
+      "$oid": "665000000000000000000102"
+    },
+    "isRepresentative": false,
+    "moveInDate": {
+      "$date": "2026-02-01T00:00:00.000Z"
+    },
+    "moveOutDate": null,
+    "vehicleCount": 0,
+    "status": "ACTIVE",
+    "createdBy": {
+      "$oid": "665000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-02-01T00:05:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-02-01T00:05:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000403"
+    },
+    "roomId": {
+      "$oid": "665000000000000000000302"
+    },
+    "renterId": {
+      "$oid": "665000000000000000000103"
+    },
+    "isRepresentative": true,
+    "moveInDate": {
+      "$date": "2026-03-01T00:00:00.000Z"
+    },
+    "moveOutDate": null,
+    "vehicleCount": 0,
+    "status": "ACTIVE",
+    "createdBy": {
+      "$oid": "665000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-03-01T00:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-01T00:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000404"
+    },
+    "roomId": {
+      "$oid": "665000000000000000000303"
+    },
+    "renterId": {
+      "$oid": "665000000000000000000104"
+    },
+    "isRepresentative": true,
+    "moveInDate": {
+      "$date": "2026-03-01T00:00:00.000Z"
+    },
+    "moveOutDate": null,
+    "vehicleCount": 1,
+    "status": "ACTIVE",
+    "createdBy": {
+      "$oid": "665000000000000000000003"
+    },
+    "createdAt": {
+      "$date": "2026-03-01T00:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-01T00:00:00.000Z"
+    }
+  }
+]

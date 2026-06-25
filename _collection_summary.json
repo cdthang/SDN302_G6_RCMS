@@ -1,0 +1,65 @@
+{
+  "databaseName": "rental_chain_management",
+  "collections": [
+    {
+      "collection": "accounts",
+      "documents": 7,
+      "description": "Authentication, roles, account status and user profile data."
+    },
+    {
+      "collection": "houses",
+      "documents": 2,
+      "description": "Rental houses and their assigned managers."
+    },
+    {
+      "collection": "rooms",
+      "documents": 4,
+      "description": "Rooms belonging to houses, including rental price, capacity and availability."
+    },
+    {
+      "collection": "room_members",
+      "documents": 4,
+      "description": "Membership/tenancy records connecting renters to rooms."
+    },
+    {
+      "collection": "equipment_items",
+      "documents": 5,
+      "description": "Equipment inventory managed for each room."
+    },
+    {
+      "collection": "service_fees",
+      "documents": 7,
+      "description": "Service fee definitions configured by each house manager."
+    },
+    {
+      "collection": "bills",
+      "documents": 3,
+      "description": "Monthly room bills with embedded charge snapshots."
+    },
+    {
+      "collection": "payments",
+      "documents": 2,
+      "description": "Payments made by renters for room bills."
+    },
+    {
+      "collection": "news",
+      "documents": 3,
+      "description": "Global or house-specific news created by admin or managers."
+    },
+    {
+      "collection": "comments",
+      "documents": 3,
+      "description": "Comments and replies created under news posts."
+    },
+    {
+      "collection": "reports",
+      "documents": 3,
+      "description": "Renter reports/maintenance requests handled by managers."
+    },
+    {
+      "collection": "password_reset_tokens",
+      "documents": 1,
+      "description": "Hashed, short-lived tokens supporting the reset-password use case."
+    }
+  ]
+}

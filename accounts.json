@@ -1,0 +1,195 @@
+[
+  {
+    "_id": {
+      "$oid": "665000000000000000000001"
+    },
+    "email": "admin@rcms.local",
+    "passwordHash": "$2b$10$pomyfzAj6G6tgRX3jwakyebuYW1tChP5GGias7UgqeCILHb17LW5a",
+    "role": "ADMIN",
+    "profile": {
+      "fullName": "Nguyen Minh Admin",
+      "phone": "0901000001",
+      "avatarUrl": null,
+      "dateOfBirth": {
+        "$date": "1990-01-15T00:00:00.000Z"
+      },
+      "address": "Ha Noi"
+    },
+    "status": "ACTIVE",
+    "lastLoginAt": {
+      "$date": "2026-06-24T01:15:00.000Z"
+    },
+    "createdAt": {
+      "$date": "2026-01-01T00:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-24T01:15:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000002"
+    },
+    "email": "manager.sun@rcms.local",
+    "passwordHash": "$2b$10$pomyfzAj6G6tgRX3jwakyebuYW1tChP5GGias7UgqeCILHb17LW5a",
+    "role": "MANAGER",
+    "profile": {
+      "fullName": "Tran Quang Huy",
+      "phone": "0902000001",
+      "avatarUrl": "/uploads/avatars/manager-sun.jpg",
+      "dateOfBirth": {
+        "$date": "1992-04-20T00:00:00.000Z"
+      },
+      "address": "Cau Giay, Ha Noi"
+    },
+    "status": "ACTIVE",
+    "lastLoginAt": {
+      "$date": "2026-06-24T00:50:00.000Z"
+    },
+    "createdBy": {
+      "$oid": "665000000000000000000001"
+    },
+    "createdAt": {
+      "$date": "2026-01-02T00:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-24T00:50:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000003"
+    },
+    "email": "manager.green@rcms.local",
+    "passwordHash": "$2b$10$pomyfzAj6G6tgRX3jwakyebuYW1tChP5GGias7UgqeCILHb17LW5a",
+    "role": "MANAGER",
+    "profile": {
+      "fullName": "Le Thu Trang",
+      "phone": "0902000002",
+      "avatarUrl": null,
+      "dateOfBirth": {
+        "$date": "1994-09-10T00:00:00.000Z"
+      },
+      "address": "Nam Tu Liem, Ha Noi"
+    },
+    "status": "ACTIVE",
+    "lastLoginAt": {
+      "$date": "2026-06-23T15:20:00.000Z"
+    },
+    "createdBy": {
+      "$oid": "665000000000000000000001"
+    },
+    "createdAt": {
+      "$date": "2026-01-02T00:10:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-23T15:20:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000101"
+    },
+    "email": "an.renter@rcms.local",
+    "passwordHash": "$2b$10$pomyfzAj6G6tgRX3jwakyebuYW1tChP5GGias7UgqeCILHb17LW5a",
+    "role": "RENTER",
+    "profile": {
+      "fullName": "Nguyen Hoang An",
+      "phone": "0911000001",
+      "avatarUrl": null,
+      "dateOfBirth": {
+        "$date": "2003-08-18T00:00:00.000Z"
+      },
+      "address": "Hai Phong"
+    },
+    "status": "ACTIVE",
+    "lastLoginAt": {
+      "$date": "2026-06-24T02:00:00.000Z"
+    },
+    "createdAt": {
+      "$date": "2026-02-01T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-24T02:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000102"
+    },
+    "email": "linh.renter@rcms.local",
+    "passwordHash": "$2b$10$pomyfzAj6G6tgRX3jwakyebuYW1tChP5GGias7UgqeCILHb17LW5a",
+    "role": "RENTER",
+    "profile": {
+      "fullName": "Pham My Linh",
+      "phone": "0911000002",
+      "avatarUrl": "/uploads/avatars/linh.jpg",
+      "dateOfBirth": {
+        "$date": "2002-12-02T00:00:00.000Z"
+      },
+      "address": "Thai Binh"
+    },
+    "status": "ACTIVE",
+    "lastLoginAt": {
+      "$date": "2026-06-23T13:10:00.000Z"
+    },
+    "createdAt": {
+      "$date": "2026-02-01T08:05:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-23T13:10:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000103"
+    },
+    "email": "duc.renter@rcms.local",
+    "passwordHash": "$2b$10$pomyfzAj6G6tgRX3jwakyebuYW1tChP5GGias7UgqeCILHb17LW5a",
+    "role": "RENTER",
+    "profile": {
+      "fullName": "Do Minh Duc",
+      "phone": "0911000003",
+      "avatarUrl": null,
+      "dateOfBirth": {
+        "$date": "2001-06-14T00:00:00.000Z"
+      },
+      "address": "Bac Ninh"
+    },
+    "status": "ACTIVE",
+    "lastLoginAt": null,
+    "createdAt": {
+      "$date": "2026-03-01T09:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-01T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000104"
+    },
+    "email": "mai.renter@rcms.local",
+    "passwordHash": "$2b$10$pomyfzAj6G6tgRX3jwakyebuYW1tChP5GGias7UgqeCILHb17LW5a",
+    "role": "RENTER",
+    "profile": {
+      "fullName": "Vu Ngoc Mai",
+      "phone": "0911000004",
+      "avatarUrl": null,
+      "dateOfBirth": {
+        "$date": "2003-03-25T00:00:00.000Z"
+      },
+      "address": "Ha Nam"
+    },
+    "status": "ACTIVE",
+    "lastLoginAt": {
+      "$date": "2026-06-22T10:30:00.000Z"
+    },
+    "createdAt": {
+      "$date": "2026-03-01T09:05:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-22T10:30:00.000Z"
+    }
+  }
+]

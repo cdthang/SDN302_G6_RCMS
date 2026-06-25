@@ -1,0 +1,295 @@
+{
+  "accounts": [
+    {
+      "keys": {
+        "email": 1
+      },
+      "options": {
+        "unique": true,
+        "name": "uq_accounts_email"
+      }
+    },
+    {
+      "keys": {
+        "profile.phone": 1
+      },
+      "options": {
+        "unique": true,
+        "name": "uq_accounts_phone"
+      }
+    },
+    {
+      "keys": {
+        "role": 1,
+        "status": 1
+      },
+      "options": {
+        "name": "idx_accounts_role_status"
+      }
+    }
+  ],
+  "houses": [
+    {
+      "keys": {
+        "code": 1
+      },
+      "options": {
+        "unique": true,
+        "name": "uq_houses_code"
+      }
+    },
+    {
+      "keys": {
+        "managerId": 1,
+        "status": 1
+      },
+      "options": {
+        "name": "idx_houses_manager_status"
+      }
+    }
+  ],
+  "rooms": [
+    {
+      "keys": {
+        "houseId": 1,
+        "roomNumber": 1
+      },
+      "options": {
+        "unique": true,
+        "name": "uq_rooms_house_number"
+      }
+    },
+    {
+      "keys": {
+        "houseId": 1,
+        "status": 1
+      },
+      "options": {
+        "name": "idx_rooms_house_status"
+      }
+    }
+  ],
+  "room_members": [
+    {
+      "keys": {
+        "roomId": 1,
+        "renterId": 1
+      },
+      "options": {
+        "unique": true,
+        "name": "uq_room_members_room_renter"
+      }
+    },
+    {
+      "keys": {
+        "renterId": 1,
+        "status": 1
+      },
+      "options": {
+        "name": "idx_room_members_renter_status"
+      }
+    }
+  ],
+  "equipment_items": [
+    {
+      "keys": {
+        "code": 1
+      },
+      "options": {
+        "unique": true,
+        "name": "uq_equipment_code"
+      }
+    },
+    {
+      "keys": {
+        "roomId": 1,
+        "status": 1
+      },
+      "options": {
+        "name": "idx_equipment_room_status"
+      }
+    }
+  ],
+  "service_fees": [
+    {
+      "keys": {
+        "houseId": 1,
+        "code": 1
+      },
+      "options": {
+        "unique": true,
+        "name": "uq_service_fees_house_code"
+      }
+    },
+    {
+      "keys": {
+        "houseId": 1,
+        "status": 1
+      },
+      "options": {
+        "name": "idx_service_fees_house_status"
+      }
+    }
+  ],
+  "bills": [
+    {
+      "keys": {
+        "billCode": 1
+      },
+      "options": {
+        "unique": true,
+        "name": "uq_bills_code"
+      }
+    },
+    {
+      "keys": {
+        "roomId": 1,
+        "billingPeriod": 1
+      },
+      "options": {
+        "unique": true,
+        "name": "uq_bills_room_period"
+      }
+    },
+    {
+      "keys": {
+        "houseId": 1,
+        "status": 1,
+        "dueDate": 1
+      },
+      "options": {
+        "name": "idx_bills_house_status_due"
+      }
+    }
+  ],
+  "payments": [
+    {
+      "keys": {
+        "paymentCode": 1
+      },
+      "options": {
+        "unique": true,
+        "name": "uq_payments_code"
+      }
+    },
+    {
+      "keys": {
+        "billId": 1,
+        "status": 1
+      },
+      "options": {
+        "name": "idx_payments_bill_status"
+      }
+    },
+    {
+      "keys": {
+        "transactionReference": 1
+      },
+      "options": {
+        "unique": true,
+        "sparse": true,
+        "name": "uq_payments_transaction_reference"
+      }
+    }
+  ],
+  "news": [
+    {
+      "keys": {
+        "houseId": 1,
+        "status": 1,
+        "publishedAt": -1
+      },
+      "options": {
+        "name": "idx_news_house_status_published"
+      }
+    },
+    {
+      "keys": {
+        "authorId": 1,
+        "createdAt": -1
+      },
+      "options": {
+        "name": "idx_news_author_created"
+      }
+    }
+  ],
+  "comments": [
+    {
+      "keys": {
+        "newsId": 1,
+        "createdAt": 1
+      },
+      "options": {
+        "name": "idx_comments_news_created"
+      }
+    },
+    {
+      "keys": {
+        "authorId": 1,
+        "status": 1
+      },
+      "options": {
+        "name": "idx_comments_author_status"
+      }
+    }
+  ],
+  "reports": [
+    {
+      "keys": {
+        "reportCode": 1
+      },
+      "options": {
+        "unique": true,
+        "name": "uq_reports_code"
+      }
+    },
+    {
+      "keys": {
+        "houseId": 1,
+        "status": 1,
+        "createdAt": -1
+      },
+      "options": {
+        "name": "idx_reports_house_status_created"
+      }
+    },
+    {
+      "keys": {
+        "createdBy": 1,
+        "createdAt": -1
+      },
+      "options": {
+        "name": "idx_reports_creator_created"
+      }
+    }
+  ],
+  "password_reset_tokens": [
+    {
+      "keys": {
+        "tokenHash": 1
+      },
+      "options": {
+        "unique": true,
+        "name": "uq_password_reset_token_hash"
+      }
+    },
+    {
+      "keys": {
+        "expiresAt": 1
+      },
+      "options": {
+        "expireAfterSeconds": 0,
+        "name": "ttl_password_reset_tokens"
+      }
+    },
+    {
+      "keys": {
+        "accountId": 1,
+        "status": 1
+      },
+      "options": {
+        "name": "idx_password_reset_account_status"
+      }
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+[
+  {
+    "_id": {
+      "$oid": "665000000000000000000601"
+    },
+    "houseId": {
+      "$oid": "665000000000000000000201"
+    },
+    "code": "ELECTRICITY",
+    "name": "Electricity",
+    "calculationType": "USAGE",
+    "unit": "kWh",
+    "unitPrice": 3500,
+    "status": "ACTIVE",
+    "createdBy": {
+      "$oid": "665000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-01-15T00:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-01-15T00:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000602"
+    },
+    "houseId": {
+      "$oid": "665000000000000000000201"
+    },
+    "code": "WATER",
+    "name": "Water",
+    "calculationType": "PER_MEMBER",
+    "unit": "person",
+    "unitPrice": 20000,
+    "status": "ACTIVE",
+    "createdBy": {
+      "$oid": "665000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-01-15T00:05:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-01-15T00:05:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000603"
+    },
+    "houseId": {
+      "$oid": "665000000000000000000201"
+    },
+    "code": "INTERNET",
+    "name": "Internet",
+    "calculationType": "FIXED_PER_ROOM",
+    "unit": "room",
+    "unitPrice": 100000,
+    "status": "ACTIVE",
+    "createdBy": {
+      "$oid": "665000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-01-15T00:10:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-01-15T00:10:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000604"
+    },
+    "houseId": {
+      "$oid": "665000000000000000000201"
+    },
+    "code": "PARKING",
+    "name": "Parking",
+    "calculationType": "PER_VEHICLE",
+    "unit": "vehicle",
+    "unitPrice": 100000,
+    "status": "ACTIVE",
+    "createdBy": {
+      "$oid": "665000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-01-15T00:15:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-01-15T00:15:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000605"
+    },
+    "houseId": {
+      "$oid": "665000000000000000000202"
+    },
+    "code": "ELECTRICITY",
+    "name": "Electricity",
+    "calculationType": "USAGE",
+    "unit": "kWh",
+    "unitPrice": 3500,
+    "status": "ACTIVE",
+    "createdBy": {
+      "$oid": "665000000000000000000003"
+    },
+    "createdAt": {
+      "$date": "2026-01-16T00:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-01-16T00:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000606"
+    },
+    "houseId": {
+      "$oid": "665000000000000000000202"
+    },
+    "code": "WATER",
+    "name": "Water",
+    "calculationType": "PER_MEMBER",
+    "unit": "person",
+    "unitPrice": 25000,
+    "status": "ACTIVE",
+    "createdBy": {
+      "$oid": "665000000000000000000003"
+    },
+    "createdAt": {
+      "$date": "2026-01-16T00:05:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-01-16T00:05:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000607"
+    },
+    "houseId": {
+      "$oid": "665000000000000000000202"
+    },
+    "code": "INTERNET",
+    "name": "Internet",
+    "calculationType": "FIXED_PER_ROOM",
+    "unit": "room",
+    "unitPrice": 120000,
+    "status": "ACTIVE",
+    "createdBy": {
+      "$oid": "665000000000000000000003"
+    },
+    "createdAt": {
+      "$date": "2026-01-16T00:10:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-01-16T00:10:00.000Z"
+    }
+  }
+]

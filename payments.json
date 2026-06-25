@@ -1,0 +1,58 @@
+[
+  {
+    "_id": {
+      "$oid": "665000000000000000000801"
+    },
+    "paymentCode": "PAY-20260605-0001",
+    "billId": {
+      "$oid": "665000000000000000000701"
+    },
+    "payerId": {
+      "$oid": "665000000000000000000101"
+    },
+    "amount": 3677500,
+    "method": "BANK_TRANSFER",
+    "transactionReference": "VCB202606050001",
+    "status": "SUCCESS",
+    "paidAt": {
+      "$date": "2026-06-05T09:30:00.000Z"
+    },
+    "confirmedBy": {
+      "$oid": "665000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-06-05T09:29:30.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-05T09:30:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "665000000000000000000802"
+    },
+    "paymentCode": "PAY-20260607-0002",
+    "billId": {
+      "$oid": "665000000000000000000703"
+    },
+    "payerId": {
+      "$oid": "665000000000000000000104"
+    },
+    "amount": 2000000,
+    "method": "CASH",
+    "transactionReference": null,
+    "status": "SUCCESS",
+    "paidAt": {
+      "$date": "2026-06-07T08:10:00.000Z"
+    },
+    "confirmedBy": {
+      "$oid": "665000000000000000000003"
+    },
+    "createdAt": {
+      "$date": "2026-06-07T08:10:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-06-07T08:10:00.000Z"
+    }
+  }
+]
